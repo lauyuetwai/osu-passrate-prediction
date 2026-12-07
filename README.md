@@ -103,7 +103,7 @@ pip install pandas numpy matplotlib seaborn statsmodels scikit-learn ossapi
 
 ## Team
 
-- **Renee Lau:** conceptualization, background research, data collection, methodology, linear regression modeling, project administration
+- **Renee Lau:** project administration, conceptualization, background research, data collection, methodology, linear regression modeling
 - **Catherine Lo:** EDA, random forest modeling, visualization
 - **Isabelle Suzukawa:** EDA, results visualization, writing
 - **Angelina Anglada:** EDA, model evaluation and cross-validation, visualization
