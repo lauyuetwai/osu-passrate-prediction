@@ -14,7 +14,7 @@ On a more technical note:
 - **Version control etiquette and best practices:**
   Working in a five-person repo taught me more about Git than I could learn in a tutorial. I learned how to resolve merge conflicts, write succinct commit messages, and I found myself being the designated member who updated files and dealt with version control problems.
 - **Machine learning libraries and CV pipelines:**
-  This was my first comprehensive introduction to scikit-learn! Using Pipeline for the first time was magical, and it inspired later practices of shared setups and functions that my other group members could reuse. 
+  This was my first comprehensive introduction to scikit-learn! Using Pipeline for the first time was super cool, and it inspired later practices of shared setups and functions that my other group members could reuse. 
 - **Standardizing data visualizations:**
   It was fun experimenting with all the different colors for plots, but standardizing a unified color palette for the group made a lot of the EDA and visualization work much easier down the line. 
   
