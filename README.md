@@ -6,7 +6,7 @@ _COGS 108 (Data Science in Practice), UC San Diego, Fall 2026, Group 064._
 
 My key takeaways:
 - **Every step of the data science process matters!** From cleaning and wrangling the data to EDA, the data we decide to include, and the visualizations that help us decide on modeling techniques, all contribute to shaping what we learn from the results.
-- **More doesn't always mean better.** We originally planned on keeping all beatmap features in the prediction, but we realized that dropping confounding and overlapping features helped strengthen the effectiveness of the resulting models, making the coefficients easier to trust and interpret.
+- **More doesn't always mean better.** We originally planned on keeping all beatmap features in the prediction, but we realized that dropping confounding and overlapping features helped strengthen the effectiveness of the resulting models, making the coefficients easier to interpret.
 - **Everything lies on interpretation!** Most of the time in this project was spent on understanding how to interpret result tables and graphs. In other words, I learned how to read data as signals for further action or probing, and that skill is arguably the most important part of data science.
 
 
